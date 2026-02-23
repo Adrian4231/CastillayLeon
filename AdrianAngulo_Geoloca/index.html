@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+     <head>
+        <title>Viajando por Castilla y León</title>
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Explorador de Monumentos</title>
+         <link rel="stylesheet" href="styles.css">
+         <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+         <link rel="shortcut icon" type="image/png" href="Castillayleon.png">
+     </head>
+
+    <body>
+    <div class="Titulo">
+         <h1>Viajando por Castilla y León</h1>
+    </div>
+         Utiliza esta página web para encontrar información y la localización de los monumentos más famosos de cada provincia de Castilla y León.
+         
+         <p>Introduce una ubicación y descubre información sobre sus monumentos. (Usa mayúsculas al principio)</p>
+
+         <input type="text" id="address" placeholder="Introduce una dirección">
+         <button onclick="searchLocation()">Buscar</button>
+
+         <div id="map"></div>
+         <div id="info"></div> <!-- Aquí aparecerá la descripción del monumento -->
+
+         <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+         <script src="script.js"></script>
+
+         <p>
+            Algunos de estos lugares son: 
+        </p>
+        <ul class="lista">
+            <li>Catedral de Burgos</li>
+            <li>Universidad de Salamanca</li>
+            <li>Acueducto de Segovia</li>
+            <li>Catedral de Palencia</li>
+            <li>Catedral de Valladolid</li>
+            <li>Iglesia de Santo Domingo</li>
+            <li>Catedral de Ávila</li>
+            <li>Catedral de Zamora</li>
+            <li>Catedral de León</li>
+        </ul>
+
+    </body>
+</html>

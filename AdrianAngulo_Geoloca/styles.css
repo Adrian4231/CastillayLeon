@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: lightblue;
+}
+    
+#map {
+    width: 80%;
+    height: 500px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+ }
+
+ .Titulo{
+    width: 100%;
+    height: 70px;
+    border: black 5px solid;
+    background-color: rgb(55, 118, 177);
+    text-align: center;
+    margin-bottom: 10px;
+ }
+
+ .lista{
+    box-sizing: border-box;
+    width: 100%;
+    height: 200px;
+    border: black 5px solid;
+    text-align: center;
+    font-weight: bolder;
+    background-color: rgb(55,118,177);
+ }
+    
